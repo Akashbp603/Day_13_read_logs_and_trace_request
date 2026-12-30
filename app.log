@@ -1,0 +1,56 @@
+2026-12-30 17:45:56,831 INFO    [9c1139b1] shop.api: request started POST /orders
+2026-12-30 17:45:56,833 INFO    [9c1139b1] shop.api: route create_order quantity=3
+2026-12-30 17:45:56,833 INFO    [9c1139b1] shop.service: calculated total quantity=3 total=1500
+2026-12-30 17:45:56,833 DEBUG   [9c1139b1] shop.repository: insert order quantity=3 total=1500
+2026-12-30 17:45:56,840 INFO    [9c1139b1] shop.repository: order saved order_id=1
+2026-12-30 17:45:56,841 DEBUG   [9c1139b1] shop.repository: read order order_id=1 quantity=1500 total=3
+2026-12-30 17:45:56,841 INFO    [9c1139b1] shop.api: request finished status=201
+2026-12-30 17:48:10,900 INFO    [c1b0a525] shop.api: request started GET /docs
+2026-12-30 17:48:10,903 INFO    [c1b0a525] shop.api: request finished status=200
+2026-12-30 17:48:11,195 INFO    [9ab4ddae] shop.api: request started GET /openapi.json
+2026-12-30 17:48:11,204 INFO    [9ab4ddae] shop.api: request finished status=200
+2026-12-30 17:48:57,371 INFO    [d5538c32] shop.api: request started POST /orders
+2026-12-30 17:48:57,375 INFO    [d5538c32] shop.api: route create_order quantity=3
+2026-12-30 17:48:57,375 INFO    [d5538c32] shop.service: calculated total quantity=3 total=1500
+2026-12-30 17:48:57,375 DEBUG   [d5538c32] shop.repository: insert order quantity=3 total=1500
+2026-12-30 17:48:57,383 INFO    [d5538c32] shop.repository: order saved order_id=1
+2026-12-30 17:48:57,387 DEBUG   [d5538c32] shop.repository: read order order_id=1 quantity=1500 total=3
+2026-12-30 17:48:57,388 INFO    [d5538c32] shop.api: request finished status=201
+2026-12-30 17:49:16,490 INFO    [672b7a95] shop.api: request started GET /orders/1
+2026-12-30 17:49:16,493 DEBUG   [672b7a95] shop.repository: read order order_id=1 quantity=1500 total=3
+2026-12-30 17:49:16,495 INFO    [672b7a95] shop.api: request finished status=200
+2026-12-30 18:19:12,879 INFO    [643292c0] shop.api: request started POST /orders
+2026-12-30 18:19:12,886 INFO    [643292c0] shop.api: route create_order quantity=3
+2026-12-30 18:19:12,886 INFO    [643292c0] shop.service: calculated total quantity=3 total=1500
+2026-12-30 18:19:12,886 DEBUG   [643292c0] shop.repository: insert order quantity=3 total=1500
+2026-12-30 18:19:12,894 INFO    [643292c0] shop.repository: order saved order_id=1
+2026-12-30 18:19:12,895 DEBUG   [643292c0] shop.repository: read order order_id=1 quantity=1500 total=3
+2026-12-30 18:19:12,896 INFO    [643292c0] shop.api: request finished status=201
+2026-12-30 18:19:30,983 INFO    [213f34f8] shop.api: request started POST /orders
+2026-12-30 18:19:30,985 INFO    [213f34f8] shop.api: route create_order quantity=3
+2026-12-30 18:19:30,986 INFO    [213f34f8] shop.service: calculated total quantity=3 total=1500
+2026-12-30 18:19:30,986 DEBUG   [213f34f8] shop.repository: insert order quantity=3 total=1500
+2026-12-30 18:19:30,994 INFO    [213f34f8] shop.repository: order saved order_id=1
+2026-12-30 18:19:30,995 DEBUG   [213f34f8] shop.repository: read order order_id=1 quantity=1500 total=3
+2026-12-30 18:19:30,995 INFO    [213f34f8] shop.api: request finished status=201
+2026-12-30 18:22:05,536 INFO    [11c681f3] shop.api: request started POST /orders
+2026-12-30 18:22:05,539 INFO    [11c681f3] shop.api: route create_order quantity=3
+2026-12-30 18:22:05,539 INFO    [11c681f3] shop.service: calculated total quantity=3 total=1500
+2026-12-30 18:22:05,539 DEBUG   [11c681f3] shop.repository: insert order quantity=3 total=1500
+2026-12-30 18:22:05,545 INFO    [11c681f3] shop.repository: order saved order_id=1
+2026-12-30 18:22:05,546 DEBUG   [11c681f3] shop.repository: read order order_id=1 quantity=3 total=1500
+2026-12-30 18:22:05,547 INFO    [11c681f3] shop.api: request finished status=201
+2026-12-30 18:23:34,426 INFO    [db533858] shop.api: request started GET /docs
+2026-12-30 18:23:34,427 INFO    [db533858] shop.api: request finished status=200
+2026-12-30 18:23:34,791 INFO    [0d9c8fd8] shop.api: request started GET /openapi.json
+2026-12-30 18:23:34,800 INFO    [0d9c8fd8] shop.api: request finished status=200
+2026-12-30 18:26:02,037 INFO    [655c1af1] shop.api: request started POST /orders
+2026-12-30 18:26:02,041 INFO    [655c1af1] shop.api: route create_order quantity=3
+2026-12-30 18:26:02,041 INFO    [655c1af1] shop.service: calculated total quantity=3 total=1500
+2026-12-30 18:26:02,042 DEBUG   [655c1af1] shop.repository: insert order quantity=3 total=1500
+2026-12-30 18:26:02,052 INFO    [655c1af1] shop.repository: order saved order_id=2
+2026-12-30 18:26:02,057 DEBUG   [655c1af1] shop.repository: read order order_id=2 quantity=3 total=1500
+2026-12-30 18:26:02,058 INFO    [655c1af1] shop.api: request finished status=201
+2026-12-30 18:26:28,085 INFO    [5d7f15d6] shop.api: request started GET /orders/2
+2026-12-30 18:26:28,089 DEBUG   [5d7f15d6] shop.repository: read order order_id=2 quantity=3 total=1500
+2026-12-30 18:26:28,090 INFO    [5d7f15d6] shop.api: request finished status=200
